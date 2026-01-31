@@ -1,17 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Zodiac Finder JS</title>
+  <!-- 01 - 31 - 2026 -->
 </head>
+
 <body>
 
   <h3>Zodiac Finder</h3>
 
-  <input type="date">
+  <input class="js-date-input" type="date">
 
   <button>Find out</button>
-  
+
+  <script>
+
+    findout = () => {
+
+      const dateValue = document.querySelector('.js-date-input').value;
+
+      console.log(dateValue);
+
+
+
+    }
+
+
+
+
+  </script>
+
 </body>
+
 </html>
