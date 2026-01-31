@@ -14,15 +14,23 @@
 
   <input class="js-date-input" type="date">
 
-  <button>Find out</button>
+  <button onclick="findOut();">Find out</button>
+
+  
 
   <script>
 
-    findout = () => {
+    findOut = () => {
 
       const dateValue = document.querySelector('.js-date-input').value;
 
       console.log(dateValue);
+
+      if(dateValue >= '2026-03-21' && dateValue <= '2026-04-19'){
+
+        console.log("Aries");
+        
+      }
 
 
 
